@@ -15,9 +15,12 @@ _Excample:_
 db = establish_db("expml")  
 ``` 
 
-### Functions:  
+<details>
+<summary><h3>Functions</h3></summary>  
 
 * ### `close()`  
+
+</details>
 
 Just use the "close" tag on the database clase to close this connection  
 
@@ -44,7 +47,8 @@ _Excample:_
 db = generate_db("expml")
 ```
 
-### Functions:  
+<details>
+<summary><h3>Functions</h3></summary>  
 
 * ### `add_table(tbl_name: str, col: dict) -> bool`  
 Parameters:  
@@ -137,11 +141,16 @@ db.add_table(
 
 _Excample:_
 
-
+</details>
 
 </details>
 
 <details>
 <summary><h2>class: operate_db()</h2></summary>
+
+<details>
+<summary><h3>Functions</h3></summary>  
+
+</details>
 
 </details>
