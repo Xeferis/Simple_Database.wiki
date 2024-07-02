@@ -1,8 +1,8 @@
 # Welcome to the Simple_Database wiki!
 
 ## Collection of Classes and Functions
-
-### Class: establish_db
+<details>
+<summary><h3>Class: establish_db()</h3></summary>
 Parameters:
 `db_name: str`
 
@@ -21,7 +21,14 @@ _Excample:_
 > db = establish_db("expml") <br>
 > #some code <br>
 > db.close() <br>
+</details>
 
-### Class: generate_db
+<details>
+<summary><h3>Class: generate_db()</h3></summary>
 
-### Class: operate_db
+</details>
+
+<details>
+<summary><h3>Class: operate_db()</h3></summary>
+
+</details>
