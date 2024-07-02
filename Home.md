@@ -2,7 +2,7 @@
 
 ### Collection of Classes and Functions
 <details>
-<summary><h2>Class: establish_db()</h2></summary>  
+<summary><h2>class: establish_db()</h2></summary>  
 
 Parameters:  
 `db_name: str`  
@@ -31,7 +31,7 @@ db.close()
 </details>
 
 <details>
-<summary><h2>Class: generate_db()</h2></summary>  
+<summary><h2>class: generate_db()</h2></summary>  
 
 Parameters:  
 `db_name: str`
@@ -142,6 +142,6 @@ _Excample:_
 </details>
 
 <details>
-<summary><h2>Class: operate_db()</h2></summary>
+<summary><h2>class: operate_db()</h2></summary>
 
 </details>
