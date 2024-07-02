@@ -2,31 +2,33 @@
 
 ## Collection of Classes and Functions
 <details>
-<summary><h3>Class: establish_db()</h3></summary>
-Parameters:
-`db_name: str`
+<summary><h3>Class: establish_db()</h3></summary>  
 
-To initialize a Database you have to give it a name or, if a database already exists, provide a name.
+Parameters:  
+`db_name: str`  
+
+To initialize a Database you have to give it a name or, if a database already exists, provide a name.  
 🛑 Nomally not used standalone, it inherits to the other classes! 🛑
 
-_Excample:_
-> db = establish_db("expml") <br>
+_Excample:_  
+> db = establish_db("expml")  
 
-### Functions:
+### Functions:  
 
-### `close()`
+* ### `close()`  
 
-Just use the "close" tag on the database clase to close this connection
+Just use the "close" tag on the database clase to close this connection  
 
-_Excample:_
-> db = establish_db("expml") <br>
-> #some code <br>
-> db.close() <br>
+_Excample:_  
+> db = establish_db("expml")  
+> #some code  
+> db.close()  
 </details>
 
 <details>
-<summary><h3>Class: generate_db()</h3></summary>
-Parameters:
+<summary><h3>Class: generate_db()</h3></summary>  
+
+Parameters:  
 `db_name: str`
 
 This class is used to build up a database. Fill it with tables or delete tables.
@@ -37,7 +39,7 @@ _Excample:_
 
 ### Functions:  
 
-### `add_table(tbl_name: str, col: dict) -> bool`  
+* ### `add_table(tbl_name: str, col: dict) -> bool`  
 Parameters:  
 `tbl_name: str`  
 `col: dict`  
@@ -49,7 +51,7 @@ _Excample:_
 
 
 
-`remove_table(tbl_name: str) -> bool`
+* ### `remove_table(tbl_name: str) -> bool`
 
 _Excample:_
 
