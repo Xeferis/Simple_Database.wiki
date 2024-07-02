@@ -1,6 +1,6 @@
 # Welcome to the Simple_Database wiki!
 
-# Collection of Classes and Functions
+### Collection of Classes and Functions
 <details>
 <summary><h2>Class: establish_db()</h2></summary>  
 
