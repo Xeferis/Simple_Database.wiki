@@ -1,8 +1,8 @@
 # Welcome to the Simple_Database wiki!
 
-## Collection of Classes and Functions
+# Collection of Classes and Functions
 <details>
-<summary><h3>Class: establish_db()</h3></summary>  
+<summary><h2>Class: establish_db()</h2></summary>  
 
 Parameters:  
 `db_name: str`  
@@ -11,7 +11,9 @@ To initialize a Database you have to give it a name or, if a database already ex
 🛑 Nomally not used standalone, it inherits to the other classes! 🛑
 
 _Excample:_  
-> db = establish_db("expml")  
+```
+db = establish_db("expml")  
+``` 
 
 ### Functions:  
 
@@ -19,14 +21,17 @@ _Excample:_
 
 Just use the "close" tag on the database clase to close this connection  
 
-_Excample:_  
-> db = establish_db("expml")  
-> #some code  
-> db.close()  
+_Excample:_
+```
+db = establish_db("expml")
+#some code  
+db.close()  
+```
+
 </details>
 
 <details>
-<summary><h3>Class: generate_db()</h3></summary>  
+<summary><h2>Class: generate_db()</h2></summary>  
 
 Parameters:  
 `db_name: str`
@@ -35,7 +40,9 @@ This class is used to build up a database. Fill it with tables or delete tables.
 It inherits from "establish_db" so it also needs the database name to generate a database or open a connection.
 
 _Excample:_
-> db = generate_db("expml") <br>
+```
+db = generate_db("expml")
+```
 
 ### Functions:  
 
@@ -47,8 +54,83 @@ Parameters:
 Return:  
 `bool`   
 
-_Excample:_
 
+Adding tables to your database by giving it a name and the column information. The dict for the column information ist structured like this:  
+```  
+"col_name": {
+                "primarykey": bool,
+                "autoincrement": bool,
+                "type": DATATYPEasSTRING,
+                "mandatory": bool,
+                "foreignkey": (
+                    bool,
+                    {
+                        "table": REFERENCE_TABLENAMEasSTRING,
+                        "column": REFERENCE_COLUMNNAMEasSTRING
+                    }
+                )
+            },
+```
+  
+_Excample:_
+```
+db.add_table(
+        "Test", {
+            "ID": {
+                "primarykey": True,
+                "autoincrement": True,
+                "type": "INTEGER",
+                "mandatory": False,
+                "foreignkey": (
+                    False,
+                    {
+                        "table": "",
+                        "column": ""
+                    }
+                )
+            },
+            "Title": {
+                "primarykey": False,
+                "autoincrement": False,
+                "type": "CHAR(20)",
+                "mandatory": True,
+                "foreignkey": (
+                    False,
+                    {
+                        "table": "",
+                        "column": ""
+                    }
+                )
+            },
+            "Name": {
+                "primarykey": False,
+                "autoincrement": False,
+                "type": "TEXT",
+                "mandatory": True,
+                "foreignkey": (
+                    False,
+                    {
+                        "table": "",
+                        "column": ""
+                    }
+                )
+            },
+            "Age": {
+                "primarykey": False,
+                "autoincrement": False,
+                "type": "INTEGER",
+                "mandatory": False,
+                "foreignkey": (
+                    False,
+                    {
+                        "table": "",
+                        "column": ""
+                    }
+                )
+            }
+        }
+    )
+```
 
 
 * ### `remove_table(tbl_name: str) -> bool`
@@ -60,6 +142,6 @@ _Excample:_
 </details>
 
 <details>
-<summary><h3>Class: operate_db()</h3></summary>
+<summary><h2>Class: operate_db()</h2></summary>
 
 </details>
