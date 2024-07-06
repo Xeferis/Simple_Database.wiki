@@ -185,7 +185,7 @@ db = operate_db("expml")
 Parameters:  
 `tbl_name: str` 
 `cntnt: dict | list[dict]`  
-`with_foreign_key: bool | list`   
+`with_foreign_key: bool | tuple -> defaults to false`   
    
 You can add single lines of data or add a whole batch of data as a list. With the foreign key parameter you can give it a table and the key that should be added. It tests if the key exists in the destination table. 
 
@@ -194,6 +194,24 @@ _Excample 1 (Single Data):_
 # DB is already initialized and table "Users" is added
 data1 = {'Name': 'John', 'Age': 30}
 db.add_content('Users', data1)
+```
+
+_Excample 2 (Batch Data):_
+```
+# DB is already initialized and table "Users" is added
+data2 = [{'Name': 'John', 'Age': 30},
+{'Name': 'Sarah', 'Age': 27},
+{'Name': 'Genji', 'Age': 35}]
+db.add_content('Users', data1)
+```
+
+_Excample 3 (Foreign key):_
+```
+# DB is already initialized and table "Users" & "Department" are added.
+# The Department ID 423 is also already added
+data3 = {'Name': 'John', 'Age': 30}
+db.add_content('Users', data1, ("Department" {"DID": 423}))
+db.close()
 ```
 
 </details>
