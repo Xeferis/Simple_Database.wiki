@@ -78,6 +78,7 @@ Adding tables to your database by giving it a name and the column information. T
   
 _Excample:_
 ```
+db = generate_db("expml")
 db.add_table(
         "Test", {
             "ID": {
@@ -134,12 +135,30 @@ db.add_table(
             }
         }
     )
+db.close()
 ```
 
 
 * ### `remove_table(tbl_name: str) -> bool`
+ 
+Parameters:  
+`tbl_name: str`   
+
+Return:  
+`bool`   
+
+This will remove a table of the database by its given name. 
+
+IMPORTANT: It will delete the table no matter what! Watch out if it has foreign relations
+
+Will return true if deletion was successful
 
 _Excample:_
+```
+db = generate_db("expml")
+db.remove_table(tbl_name: str)
+db.close()
+```
 
 </details>
 
