@@ -214,6 +214,39 @@ db.add_content('Users', data1, ("Department" {"DID": 423}))
 db.close()
 ```
 
+* ### `del_content()`
+ 
+Parameters:  
+
+   
+
+_Excample:_
+```
+
+```
+
+* ### `get_content()`
+ 
+Parameters:  
+
+   
+
+_Excample:_
+```
+
+```
+
+* ### `search_table()`
+ 
+Parameters:  
+
+   
+
+_Excample:_
+```
+
+```
+
 </details>
 
 </details>
