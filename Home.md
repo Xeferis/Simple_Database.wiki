@@ -217,23 +217,41 @@ db.close()
 * ### `del_content()`
  
 Parameters:  
+`tbl_name: str` 
+`search: dict`
 
+You can remove content with this function by searching for attributes. All datasets that will be found are going to be deleted.
+
+IMPORTANT: There is no confirmation. If it finds something it deletes it.
    
 
 _Excample:_
 ```
-
+# DB is already initialized and table "Users" is added.
+# The Dataset for the name "Bob" is added.
+data2delete = {'name': 'Bob'}
+db.del_content('Users', data2delete)
+# Now all Data where the name was "Bob" has been deleted!
 ```
 
 * ### `get_content()`
  
 Parameters:  
+`tbl_name: str` 
 
+Returns:  
+`list`
    
+
+With this you get all the data from a specific table.
 
 _Excample:_
 ```
-
+# DB is already initialized and table "Users" is added.
+# The Database is filled with data
+data = db.get_content('Users')
+print(data)
+# Now all Data will be printed
 ```
 
 * ### `search_table()`
