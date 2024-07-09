@@ -8,7 +8,7 @@ Parameters:
 `db_name: str`  
 
 To initialize a Database you have to give it a name or, if a database already exists, provide a name.  
-🛑 Nomally not used standalone, it inherits to the other classes! 🛑
+🛑 Normally not used standalone, it inherits to the other classes! 🛑
 
 _Excample:_  
 ```
