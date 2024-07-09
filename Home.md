@@ -257,12 +257,22 @@ print(data)
 * ### `search_table()`
  
 Parameters:  
+`tbl_name: str` 
+`search: dict`
 
+Returns:  
+`list`
    
+You can search for specific datasets and all the found data will be returned as list
 
 _Excample:_
 ```
-
+# DB is already initialized and table "Users" is added.
+# The Database is filled with data
+data2search = {'name': 'Bob'}
+found_data = db.search_content('Users', data2search)
+print(found_data)
+# Now all Datasets with the name "Bob" will be printed
 ```
 
 </details>
