@@ -214,6 +214,18 @@ db.add_content('Users', data1, ("Department" {"DID": 423}))
 db.close()
 ```
 
+* ### `update_content()`
+ 
+Parameters:  
+`tbl_name: str` 
+`search: dict`
+`cntnt: dict | dict`  
+ 
+   
+You can update datasets by searching for it and then fill the new information.
+
+_Excample 1:_
+
 * ### `del_content()`
  
 Parameters:  
